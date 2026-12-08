@@ -1,0 +1,21 @@
+[
+  {
+    "package": "mfrmr",
+    "url": "https://github.com/Ryuya-dot-com/mfrmr"
+  },
+  {
+    "package": "mfrmplanr",
+    "url": "https://github.com/Ryuya-dot-com/mfrmplanr",
+    "branch": "*release"
+  },
+  {
+    "package": "glmmplanr",
+    "url": "https://github.com/Ryuya-dot-com/glmmplanr",
+    "branch": "*release"
+  },
+  {
+    "package": "ldfreq",
+    "url": "https://github.com/Ryuya-dot-com/ldfreq",
+    "branch": "*release"
+  }
+]
